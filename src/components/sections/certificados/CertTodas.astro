@@ -9,6 +9,7 @@ import Section from '~/components/ui/Section.astro';
 import Button from '~/components/ui/Button.astro';
 import Icon from '~/components/ui/Icon.astro';
 import { site } from '~/data/site';
+import { recentCourses } from '~/data/certificates';
 
 const linkedin = site.socials.find((s) => s.id === 'linkedin');
 ---
@@ -27,9 +28,17 @@ const linkedin = site.socials.find((s) => s.id === 'linkedin');
 
     <div class="cert-todas__body">
       <p class="cert-todas__text">
-        En mi CV están las principales. También puedes revisar mi perfil de
-        LinkedIn.
+        En mi CV están las principales y en LinkedIn, la lista completa. Estos
+        son mis cursos más recientes de Platzi, de 2026:
       </p>
+      <dl class="cert-todas__recent">
+        {recentCourses.map((g) => (
+          <div>
+            <dt>{g.label}</dt>
+            <dd>{g.courses.join(' · ')}</dd>
+          </div>
+        ))}
+      </dl>
       <div class="cert-todas__actions">
         <Button href={site.cvPath} variant="secondary" iconName="descarga" download>
           Descargar CV
@@ -118,6 +127,25 @@ const linkedin = site.socials.find((s) => s.id === 'linkedin');
     line-height: 1.65;
     max-width: 56ch;
     margin-bottom: 1.2rem;
+  }
+
+  .cert-todas__recent {
+    display: grid;
+    gap: 0.9rem;
+    max-width: 70ch;
+    margin-bottom: 1.4rem;
+  }
+  .cert-todas__recent dt {
+    font-family: var(--font-tech);
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--text-faint);
+    margin-bottom: 0.3rem;
+  }
+  .cert-todas__recent dd {
+    color: var(--text-muted);
+    line-height: 1.65;
   }
 
   .cert-todas__actions {
