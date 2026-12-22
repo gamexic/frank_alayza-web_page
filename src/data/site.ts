@@ -21,6 +21,7 @@ export interface SiteData {
     timezone: string;
   };
   cvPath: string;
+  cvPathEn: string;
   socials: SocialLink[];
 }
 
@@ -41,6 +42,7 @@ export const site: SiteData = {
     timezone: 'GMT-5',
   },
   cvPath: '/assets/cv/cv-frank-alayza.pdf',
+  cvPathEn: '/assets/cv/cv-frank-alayza-en.pdf',
   socials: [
     {
       id: 'linkedin',

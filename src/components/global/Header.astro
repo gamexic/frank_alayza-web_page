@@ -173,6 +173,7 @@ const isActive = (href: string) => (href.replace(/\/+$/, '') || '/') === current
     padding: 0.4rem 0.15rem;
     font-size: 0.94rem;
     color: var(--text-muted);
+    white-space: nowrap;
     transition: color var(--dur) var(--ease-out-expo);
   }
 
@@ -247,6 +248,9 @@ const isActive = (href: string) => (href.replace(/\/+$/, '') || '/') === current
   /* Hamburguesa (solo móvil) */
   .nav-burger {
     display: none;
+    /* Por encima del panel movil, para poder cerrarlo con la X. */
+    position: relative;
+    z-index: 121;
     place-items: center;
     width: 44px;
     height: 44px;
@@ -408,6 +412,10 @@ const isActive = (href: string) => (href.replace(/\/+$/, '') || '/') === current
     .nav-desktop {
       display: none;
     }
+    /* Sin nav, la hamburguesa quedaba pegada al logo. */
+    .header-actions {
+      margin-left: auto;
+    }
     .btn-cv {
       display: none;
     }
@@ -422,7 +430,9 @@ const isActive = (href: string) => (href.replace(/\/+$/, '') || '/') === current
     }
   }
 
-  @media (max-width: 559px) {
+  /* La marca escrita se oculta en movil y tambien cuando no entra junto a los
+     8 enlaces del nav (queda el isotipo). */
+  @media (max-width: 559px), (min-width: 880px) and (max-width: 1199px) {
     .brand-word {
       display: none;
     }

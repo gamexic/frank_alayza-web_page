@@ -1,6 +1,6 @@
 // Certificados destacados (12). Fuente: certificados.html.
 // Los PDFs viven en public/assets/certificados/ (nombres verificados en disco).
-// category se usa para la FilterBar.
+// category se usa para la FilterBar. El año es el que figura en cada PDF.
 
 export type CertCategory =
   | 'ia-generativa'
@@ -35,7 +35,7 @@ export const certFilters: CertFilter[] = [
 ];
 
 // Total y plataformas para el resumen de "formación continua".
-export const certificatesTotal = '110+';
+export const certificatesTotal = '115+';
 export const certificatesPlatforms = ['Platzi', 'DataCamp', 'HarvardX', 'ICPNA'];
 
 export const certificates: Certificate[] = [
@@ -59,7 +59,7 @@ export const certificates: Certificate[] = [
     id: 'fastapi',
     title: 'Curso de FastAPI',
     issuer: 'Platzi',
-    year: '2026',
+    year: '2024',
     category: 'desarrollo',
     pdf: '/assets/certificados/fastapi-platzi.pdf',
   },
@@ -67,7 +67,7 @@ export const certificates: Certificate[] = [
     id: 'fundamentos-ingenieria-datos',
     title: 'Curso de Fundamentos de Ingeniería de Datos',
     issuer: 'Platzi',
-    year: '2026',
+    year: '2023',
     category: 'data-ingenieria',
     pdf: '/assets/certificados/fundamentos-ingenieria-datos-platzi.pdf',
   },
@@ -75,7 +75,7 @@ export const certificates: Certificate[] = [
     id: 'intermediate-sql',
     title: 'Intermediate SQL',
     issuer: 'DataCamp',
-    year: '2024',
+    year: '2023',
     category: 'data-ingenieria',
     pdf: '/assets/certificados/intermediate-sql-datacamp.pdf',
   },
@@ -83,7 +83,7 @@ export const certificates: Certificate[] = [
     id: 'big-data-ml-gcp',
     title: 'Curso de Big Data y Machine Learning con Google Cloud Platform',
     issuer: 'Platzi',
-    year: '2026',
+    year: '2023',
     category: 'cloud-ml',
     pdf: '/assets/certificados/big-data-machine-learning-gcp-platzi.pdf',
   },
@@ -105,9 +105,9 @@ export const certificates: Certificate[] = [
   },
   {
     id: 'langchain',
-    title: 'Curso de LangChain',
+    title: 'Curso de Desarrollo de Aplicaciones de IA con LangChain: Chatbots',
     issuer: 'Platzi',
-    year: '2026',
+    year: '2024',
     category: 'ia-generativa',
     pdf: '/assets/certificados/langchain-platzi.pdf',
   },
@@ -131,7 +131,7 @@ export const certificates: Certificate[] = [
     id: 'ingles-icpna',
     title: 'Advanced Program of English',
     issuer: 'ICPNA Perú',
-    year: '2023',
+    year: '2022',
     category: 'idiomas',
     pdf: '/assets/certificados/advanced-program-english-icpna.pdf',
   },
