@@ -16,7 +16,7 @@ import retrato from '~/assets/fotos/frank-alayza-evolucion-transparente-sin-nomb
 // Intro reescrita al angulo "builder de negocios de tecnologia".
 // CONFIRMAR FRANK: redaccion definitiva de la intro y los bullets.
 const intro =
-  'Administrador de negocios de tecnología (Universidad de Lima) que construye y administra negocios con inteligencia artificial. Uno visión de negocio con ejecución técnica AI Native —agentes, automatizaciones y software— para convertir ideas en resultados medibles.';
+  'Soy cofundador y CEO de Clevun y estudio Administración en la Universidad de Lima. Construyo negocios con inteligencia artificial y uno la visión de negocio con la ejecución técnica: agentes, automatizaciones y software.';
 
 const points = [
   'Construyo negocios de tecnología alineando estrategia, producto y ejecución.',
@@ -46,6 +46,7 @@ const points = [
       <div class="about-hero__actions reveal" data-delay="400">
         <Button href="#proceso" variant="primary" magnetic iconName="flecha">Conóceme</Button>
         <Button href={site.cvPath} variant="secondary" iconName="descarga" download>Descargar CV</Button>
+        <Button href={site.cvPathEn} variant="ghost" iconName="descarga" download>CV en inglés</Button>
       </div>
 
       <div class="about-hero__social reveal" data-delay="470" aria-label="Redes sociales">
@@ -86,6 +87,8 @@ const points = [
 <style>
   .about-hero {
     padding-block: clamp(2.5rem, 6vw, var(--space-step-5));
+    /* El halo del retrato se sale unos px y generaba scroll horizontal. */
+    overflow-x: clip;
   }
 
   .about-hero__grid {

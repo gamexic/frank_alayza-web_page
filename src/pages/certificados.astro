@@ -1,8 +1,8 @@
 ---
 /**
  * certificados.astro — Certificaciones y acreditaciones.
- * Hero compacto + banda de resumen (Counter 110+ + plataformas) + grid con
- * FilterBar + colapsable "Ver todas (+98 más)" con CV/LinkedIn + CTA.
+ * Hero compacto + banda de resumen (Counter 115+ + plataformas) + grid con
+ * FilterBar + colapsable "Ver todas (+103 más)" con CV/LinkedIn + CTA.
  */
 import BaseLayout from '~/layouts/BaseLayout.astro';
 import Counter from '~/components/ui/Counter.astro';
@@ -13,9 +13,10 @@ import CertCta from '~/components/sections/certificados/CertCta.astro';
 import { certificatesTotal, certificatesPlatforms } from '~/data/certificates';
 
 const title = 'Certificados – Frank Alayza';
-const description = 'Certificados de Frank Alayza - Formación y acreditaciones.';
+const description =
+  'Certificados de Frank Alayza en IA, datos, cloud, desarrollo e inglés: CS50 de Harvard, LangGraph, RAG con Azure, FastAPI y más, con su PDF.';
 
-// certificatesTotal es un string ("110+"); el Counter necesita el número.
+// certificatesTotal es un string ("115+"); el Counter necesita el número.
 const totalValue = parseInt(certificatesTotal, 10) || 0;
 ---
 

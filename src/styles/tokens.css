@@ -32,7 +32,7 @@
   /* Texto */
   --text: #f0f0f5;
   --text-muted: #a0a0b0;
-  --text-faint: #6b6b7b;
+  --text-faint: #8a8a9c;
 
   /* Roles semanticos */
   --accent: var(--gold);

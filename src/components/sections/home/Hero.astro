@@ -13,7 +13,6 @@
  */
 import Button from '~/components/ui/Button.astro';
 import MediaSlot from '~/components/ui/MediaSlot.astro';
-import { site } from '~/data/site';
 ---
 
 <section class="hero" aria-label="Presentación">
@@ -37,7 +36,9 @@ import { site } from '~/data/site';
       <span class="hero__line"><span class="hero__line-inner">con inteligencia artificial</span></span>
     </h1>
 
-    <p class="hero__subtitle reveal" data-delay="480">{site.description}</p>
+    <p class="hero__subtitle reveal" data-delay="480">
+      Soy cofundador y CEO de Clevun, un CRM con un agente de IA que atiende y agenda por WhatsApp. También llevo Iceguin, monitoreo de temperatura para refrigeración comercial.
+    </p>
 
     <div class="hero__ctas reveal" data-delay="600">
       <Button href="/contacto" variant="primary" size="lg" magnetic iconName="flecha">Conectar</Button>
@@ -226,6 +227,14 @@ import { site } from '~/data/site';
   }
 
   /* ---------- Responsive ---------- */
+  /* Pantallas de portatil: el titulo se ajusta al alto para que los botones
+     se vean sin hacer scroll. */
+  @media (min-width: 880px) and (max-height: 900px) {
+    .hero__title { font-size: clamp(2.6rem, 8.6vh, 5.6rem); max-width: 26ch; }
+    .hero__inner { padding-bottom: 3.5rem; }
+    .hero__scroll-wrap { display: none; }
+  }
+
   @media (max-width: 560px) {
     .hero__title { max-width: 12ch; }
     .hero__ctas :global(.btn) { flex: 1 1 auto; }

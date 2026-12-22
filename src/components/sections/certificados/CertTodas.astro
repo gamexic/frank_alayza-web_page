@@ -1,8 +1,8 @@
 ---
 /**
- * CertTodas.astro — Tarjeta colapsable "Ver todas las certificaciones (+98 más)".
+ * CertTodas.astro — Tarjeta colapsable "Ver todas las certificaciones (+103 más)".
  * Usa un <details>/<summary> nativo (accesible por teclado, sin JS ni diálogos
- * del navegador). Dentro: texto breve + Button "Descargar CV completo" (download)
+ * del navegador). Dentro: texto breve + Button "Descargar CV" (download)
  * + Button ghost "Ver en LinkedIn". Fuente: data/site.ts.
  */
 import Section from '~/components/ui/Section.astro';
@@ -18,7 +18,7 @@ const linkedin = site.socials.find((s) => s.id === 'linkedin');
     <summary class="cert-todas__summary">
       <span class="cert-todas__label">
         Ver todas las certificaciones
-        <span class="cert-todas__count">+98 más</span>
+        <span class="cert-todas__count">+103 más</span>
       </span>
       <span class="cert-todas__chevron" aria-hidden="true">
         <Icon name="flecha" size={18} accent="gold" />
@@ -27,12 +27,12 @@ const linkedin = site.socials.find((s) => s.id === 'linkedin');
 
     <div class="cert-todas__body">
       <p class="cert-todas__text">
-        La lista completa de mis certificaciones está disponible en mi CV o en mi
-        perfil de LinkedIn.
+        En mi CV están las principales. También puedes revisar mi perfil de
+        LinkedIn.
       </p>
       <div class="cert-todas__actions">
         <Button href={site.cvPath} variant="secondary" iconName="descarga" download>
-          Descargar CV completo
+          Descargar CV
         </Button>
         {linkedin && (
           <Button
