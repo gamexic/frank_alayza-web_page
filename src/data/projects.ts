@@ -1,5 +1,5 @@
 // Proyectos. Dos niveles:
-//  - businesses: negocios propios estrella (Clevun, Iceguin) con nombre y enlace.
+//  - businesses: negocios propios (Clevun, Tekapto, Iceguin) con nombre y enlace.
 //  - games: juegos 3D propios (se juegan en el navegador).
 //  - cases: 3 casos anónimos existentes (Problema / Enfoque / Resultado).
 // Fuente: proyectos.html (casos) + posicionamiento del plan (negocios propios).
@@ -78,6 +78,18 @@ export const businesses: Business[] = [
     featured: true,
   },
   {
+    id: 'tekapto',
+    icon: 'app-web-ai',
+    name: 'Tekapto',
+    tagline: 'Estudio tecnológico: webs, automatización y software',
+    description:
+      'Estudio que ayuda a empresas y emprendedores a construir, automatizar y resolver problemas con tecnología: páginas web, automatizaciones y software a medida.',
+    url: 'https://tekapto.com',
+    accent: 'gold',
+    badge: 'Negocio propio',
+    featured: true,
+  },
+  {
     id: 'iceguin',
     icon: 'termometro',
     name: 'Iceguin',
@@ -87,7 +99,7 @@ export const businesses: Business[] = [
       'Sistema de monitoreo de temperatura con alertas en tiempo real para refrigeración comercial. Cuida la cadena de frío del sector alimentario y avisa antes de que una falla se convierta en pérdida.',
     url: 'https://iceguin.com',
     accent: 'cyan',
-    badge: 'Negocio propio',
+    badge: 'En pausa',
     featured: true,
   },
 ];

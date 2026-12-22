@@ -1,6 +1,6 @@
 ---
 /**
- * NegociosDestacados.astro — Negocios propios estrella (Clevun, Iceguin).
+ * NegociosDestacados.astro — Negocios propios (Clevun, Tekapto, Iceguin).
  * Dos showcase cards GRANDES premium, una por fila en desktop con layout
  * asimétrico alternado (media/texto). La imagen usa MediaSlot (enchufe Higgsfield):
  * si Frank suelta `proyecto-clevun.*` / `proyecto-iceguin.*` en
@@ -21,6 +21,7 @@ import { businesses } from '~/data/projects';
 // Chips derivados de la descripción de cada negocio (no son claims nuevos).
 const features: Record<string, string[]> = {
   clevun: ['Atiende 24/7', 'Agenda citas', 'Cobra por WhatsApp', 'Agente de IA'],
+  tekapto: ['Páginas web', 'Automatización', 'Software a medida'],
   iceguin: ['Alertas en tiempo real', 'Cadena de frío', 'Refrigeración comercial'],
 };
 
@@ -37,7 +38,7 @@ const accentVar = (a: string): string =>
   id="negocios"
   eyebrow="Negocios propios"
   title="Lo que estoy construyendo"
-  intro="Productos que fundé y opero de punta a punta: estrategia, tecnología y ejecución con IA en un solo lugar."
+  intro="Negocios que fundé: estrategia, tecnología y ejecución con IA en un solo lugar."
   tone="base"
   width="wide"
 >

@@ -48,7 +48,7 @@ export function personSchema(): Record<string, unknown> {
   };
 }
 
-/** Organizations — negocios propios de Frank (Clevun, Iceguin) con founder ref. */
+/** Organizations — negocios propios de Frank (Clevun, Tekapto, Iceguin) con founder ref. */
 export function organizationSchemas(): Record<string, unknown>[] {
   const founder = {
     '@type': 'Person',
@@ -63,6 +63,14 @@ export function organizationSchemas(): Record<string, unknown>[] {
       url: 'https://clevun.com',
       description:
         'CRM con agente de IA por WhatsApp para gestionar clientes, citas y ventas.',
+      founder,
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      name: 'Tekapto',
+      url: 'https://tekapto.com',
+      description: 'Estudio tecnológico: webs, automatización y software a medida.',
       founder,
     },
     {
