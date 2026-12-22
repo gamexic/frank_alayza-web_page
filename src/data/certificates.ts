@@ -38,6 +38,32 @@ export const certFilters: CertFilter[] = [
 export const certificatesTotal = '115+';
 export const certificatesPlatforms = ['Platzi', 'DataCamp', 'HarvardX', 'ICPNA'];
 
+// Cursos de Platzi aprobados en 2026 (nombre tal como figura en el certificado).
+export const recentCourses: { label: string; courses: string[] }[] = [
+  {
+    label: 'IA y agentes',
+    courses: [
+      'Claude AI', 'Claude Fable 5', 'GPT-5.6', 'OpenAI Codex', 'Perplexity', 'OpenClaw',
+      'Jev AI', 'HeyGen', 'Agentes de AI con Copilot Studio', 'Tips y trucos de IA',
+    ],
+  },
+  {
+    label: 'IA en el negocio',
+    courses: [
+      'Curso para ser CEO', 'IA para finanzas', 'IA para servicio al cliente',
+      'IA para reuniones y notas', 'Diseño ético de productos digitales con IA',
+      'Inglés para trabajar con IA',
+    ],
+  },
+  {
+    label: 'Desarrollo y datos',
+    courses: [
+      'Fundamentos de ingeniería de software', 'Fundamentos de Python', 'Git y GitHub',
+      'Supabase', 'Páginas web con v0', 'Obsidian', 'Developer Foundations',
+    ],
+  },
+];
+
 export const certificates: Certificate[] = [
   {
     id: 'cs50x',
