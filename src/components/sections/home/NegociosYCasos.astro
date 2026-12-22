@@ -1,7 +1,7 @@
 ---
 /**
  * NegociosYCasos.astro — Lo nuevo del posicionamiento builder.
- *  1) "Negocios que construyo": 2 tarjetas grandes premium (Clevun / Iceguin)
+ *  1) "Negocios que construyo": 3 tarjetas (Clevun / Tekapto / Iceguin)
  *     con icono tematico, tagline, descripcion y enlace externo.
  *  2) "Casos de trabajo": 3 casos anonimos compactos (Problema / Enfoque /
  *     Resultado). La metrica +120% usa la animacion de contador ([data-counter]).
@@ -26,10 +26,9 @@ const caseAccents: Array<'cyan' | 'purple' | 'gold'> = ['cyan', 'purple', 'gold'
     <!-- ===================== Negocios propios ===================== -->
     <header class="ny__head">
       <p class="eyebrow reveal">Negocios que construyo</p>
-      <h2 class="ny__title reveal" data-delay="60">Productos propios, en producción</h2>
+      <h2 class="ny__title reveal" data-delay="60">Mis negocios de tecnología</h2>
       <p class="ny__intro reveal" data-delay="120">
-        No solo asesoro: lanzo y opero mis propios negocios de tecnología. Dos que
-        hoy dan servicio a clientes reales.
+        No solo asesoro: lanzo y opero mis propios negocios de tecnología.
       </p>
     </header>
 
@@ -213,7 +212,7 @@ const caseAccents: Array<'cyan' | 'purple' | 'gold'> = ['cyan', 'purple', 'gold'
 
   @media (min-width: 760px) {
     .ny-biz {
-      grid-template-columns: repeat(2, 1fr);
+      grid-template-columns: repeat(3, 1fr);
     }
   }
 

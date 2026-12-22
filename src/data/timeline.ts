@@ -30,6 +30,22 @@ export const timeline: TimelineEntry[] = [
       'Dirijo el producto y construyo la plataforma: un CRM con agente de IA que atiende y agenda por WhatsApp para negocios de servicios.',
   },
   {
+    id: 'tekapto',
+    year: '2026',
+    period: 'Ago 2026 – Actualidad',
+    title: 'Cofundador y CEO — Tekapto',
+    description:
+      'Estudio tecnológico que construye webs, automatizaciones y software a medida para empresas y emprendedores.',
+  },
+  {
+    id: 'iceguin',
+    year: '2026',
+    period: 'Abr – Sept 2026',
+    title: 'Cofundador y CEO — Iceguin',
+    description:
+      'Monitoreo de temperatura para refrigeración comercial. Proyecto en pausa.',
+  },
+  {
     id: 'ai-engineer',
     year: '2026',
     period: '2026-1 – Actualidad',
@@ -49,7 +65,7 @@ export const timeline: TimelineEntry[] = [
     id: 'analytics-br',
     year: '2023',
     period: 'Dic 2023 – Dic 2025',
-    title: 'Deputy CTO — Analytics BR',
+    title: 'CTO — Analytics BR',
     description:
       'Responsable del área de tecnología durante dos años, con foco en ciencia de datos, automatización de procesos, bases de datos y gestión técnica del equipo.',
   },
